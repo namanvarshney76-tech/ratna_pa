@@ -184,7 +184,7 @@ class ChequePaymentParser:
                 flow = Flow.from_client_config(
                     client_config=creds_data,
                     scopes=combined_scopes,
-                    redirect_uri=st.secrets.get("redirect_uri", "https://cheque-payment-parser.streamlit.app/")
+                    redirect_uri=st.secrets.get("redirect_uri", "https://ratnapa.streamlit.app/")
                 )
                 
                 # Generate authorization URL
@@ -1561,4 +1561,5 @@ def main():
 
 # Run the application
 if __name__ == "__main__":
+
     main()
