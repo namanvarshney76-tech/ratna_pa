@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Instamart Cheque Payment Parser - Streamlit App
+Ratna Cheque Payment Parser - Streamlit App
 Extracts cheque payment data from PDFs and logs to Google Sheets
 """
 
@@ -1111,7 +1111,7 @@ class ChequePaymentParser:
 
 def main():
     """Main Streamlit application"""
-    st.title("💰 Instamart Cheque Payment Parser")
+    st.title("💰 Ratna Cheque Payment Parser")
     st.markdown("### Extract cheque payment data from PDFs and log to Google Sheets")
     
     # Initialize parser instance in session state
@@ -1563,4 +1563,5 @@ def main():
 if __name__ == "__main__":
 
     main()
+
 
