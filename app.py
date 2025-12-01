@@ -35,7 +35,7 @@ warnings.filterwarnings("ignore")
 
 # Configure Streamlit page
 st.set_page_config(
-    page_title="Instamart Cheque Payment Parser",
+    page_title="Ratna Payment Advisor",
     page_icon="💰",
     layout="wide",
     initial_sidebar_state="expanded"
@@ -1563,3 +1563,4 @@ def main():
 if __name__ == "__main__":
 
     main()
+
